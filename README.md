@@ -63,10 +63,4 @@ It demonstrates:
 ### 📜 License
 This project is licensed under the MIT License.
 Free to use, modify, and share.
-
----
-
-Let me know if you'd like me to:
-- Embed badges (build status, license, etc.)
-- Help with a demo GIF or screenshot formatting
 - Add a "Contributing" section if it’s open source collaboration-ready
